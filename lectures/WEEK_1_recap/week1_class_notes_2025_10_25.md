@@ -352,7 +352,7 @@ VALUES (1, 'Engineering'), (2, 'Marketing');
 INSERT INTO employees VALUES (101, 'Alice', 'Smith', 1);
 INSERT INTO employees VALUES (102, 'Bob', 'Johnson', 2);
 
--- Thefollowing INSERT statement will fail 
+-- The following INSERT statement will fail 
 -- because dept_id=99 does not exist in departments
 INSERT INTO employees VALUES (103, 'Eve', 'Adams', 99);
 ```

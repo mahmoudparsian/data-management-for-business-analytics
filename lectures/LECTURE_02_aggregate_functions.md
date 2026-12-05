@@ -85,10 +85,10 @@ mysql> select (50.00+5.00+30.00+70.00+8.00+12.00)/6.0;
 
 SELECT AVG(amount) AS avg_amount,
        count(amount) as cnt, 
-       GROUP_CONCAT(amount) AS list_of_amout 
+       GROUP_CONCAT(amount) AS list_of_amount 
 FROM sales;
 +------------+-----+-----------------------------------+
-| avg_amount | cnt | list_of_amout                     |
+| avg_amount | cnt | list_of_amount                    |
 +------------+-----+-----------------------------------+
 |  29.166667 |   6 | 50.00,5.00,30.00,70.00,8.00,12.00 |
 +------------+-----+-----------------------------------+

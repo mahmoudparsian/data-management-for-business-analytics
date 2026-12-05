@@ -1,7 +1,7 @@
 Consider the following  table in MySQL:
 
 1. provide a python program to read teachers table
-from mysql and then do explatory analysis of this 
+from mysql and then do exploratory analysis of this 
 data, and then some basic interesting "group by"
 operations with plots.
 

@@ -56,8 +56,8 @@ These files were imported into MySQL using LOAD DATA INFILE.
 # Project Demonstrates
 
 - Ability to import and work with external data in MySQL.
-- Skill of writing Basic & Advance level (Such as Grouping, Joins, Aggregession & Filtering) queries to solve business problems.
+- Skill of writing Basic & Advance level (Such as Grouping, Joins, Aggregation & Filtering) queries to solve business problems.
 - Ability of analyzing revenue trends, customer purchasing behavior, inventory levels and top-performing genres/authors.
 
 ## View the Queries
-Click on this link to see the queries: https://github.com/Shahimti/SQL-Data-Analytics-BookStore/blob/main/Bookstore%20Portfolio%20Project.sql
+Click on this link to see the queries: https://github.com/mahmoudparsian/data-management-for-business-analytics/blob/main/sample_databases/SQL-Data-Analytics-BookStore/Bookstore%20Portfolio%20Project.sql (permalink: https://github.com/mahmoudparsian/data-management-for-business-analytics/blob/b6bd03e3bd313ae0263817e215a6bfb83a998f2d/sample_databases/SQL-Data-Analytics-BookStore/Bookstore%20Portfolio%20Project.sql ).

@@ -44,7 +44,7 @@ select name , price from products;
 select name  from products 
 where price <=200;
 
-#Q4. Select prouduts with the prices between 60 and 120.
+#Q4. Select products with prices between 60 and 120.
 select * from products
 where price between 60 and 120;
 
