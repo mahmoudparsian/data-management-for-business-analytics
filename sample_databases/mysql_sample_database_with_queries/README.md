@@ -1,7 +1,7 @@
 ## SCHOOL DATABASE
 
 ### PROJECT DESCRIPTION
-This database schema organizes a schooll workflow into tables where they are constrained to foreign keys to link the tables together characterized by 5th normal form.
+This database schema organizes a school workflow into tables where they are constrained to foreign keys to link the tables together characterized by 5th normal form.
 
 ### Tools
 - MySQL workbench
@@ -91,7 +91,7 @@ add foreign key(department)
  references department(depart_id) on delete set null;
 ```
 
-### Adding more tables to dtabase schema
+### Adding more tables to database schema
 
 ```sql
 create table student_leaders(
@@ -181,7 +181,7 @@ values (2000,"collins","kipkirui",2021,13,"M"),(2001,"shadrack","kirui",2021,13,
        (2043,"Brian","Onsoro",2024,3,"M"),(2044,"Emmanuel","Nyongeza",2024,3,"M"),(2045,"gift","koech",2024,3,"F"),
        (2046,"Felix","Oyuki",2024,4,"M"),(2047,"irine","Nyongeza",2024,4,"F"),(2048,"Marrion","koech",2024,4,"F");
 ```
-### updating the streams values which had innitially null values 
+### updating the streams values which had initially null values 
 - we could not insert stream head values to our table because it is pointing to students table which had no values inserted yet. we set it to null to enable us insert values to all the columns. After inserting values to students table, then we can update the streams table.
 
  ```sql
@@ -267,7 +267,7 @@ insert into student_leaders
 ```
 
 ## WORKING WITH SQL QUERIES
-### Aggregate fuctions
+### Aggregate functions
 
 ```sql
   -- count the number of students and group them as male or female 
@@ -411,7 +411,7 @@ where salary between 20000 and 40000;
 
  ### multiple row sub query
  ```sql
--- sub query returns  multiple columns and maltiple rows
+-- sub query returns  multiple columns and multiple rows
  -- sub query returns only 1 column and multiple rows
 /* QUIZ: find te teaching_staff who earn the highest salary in each department */
 

@@ -31,7 +31,7 @@ The dataset consists of the following tables with their respective columns:
 ## Importing the SQL file
 
 ```shell
-myqsl -u yourUserName -p
+mysql -u yourUserName -p
 ```
 
 You'll be asked to type your password. Then type your password.
